@@ -8,6 +8,7 @@ Kurulumlar [Releases](https://github.com/MAQ-Technologies/MAQ-Technologies-Relea
 |---|---|
 | MAQ Drive | `drive-vX.Y.Z` |
 | MAQ FTPServer | `ftpserver-vX.Y.Z` |
+| MAQ SIPhone | `siphone-vX.Y.Z` |
 
 - Sonunda tarih olan etiketler (ör. `ftpserver-v1.5.3-20261224`), aynı sürüm numarasıyla yeniden yapılmış yerel derlemelerdir.
 - GitHub'ın "Latest" işareti kullanılmaz: depo başına tektir, burada birden çok ürün var.

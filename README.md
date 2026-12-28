@@ -10,7 +10,6 @@ Kurulumlar [Releases](https://github.com/MAQ-Technologies/MAQ-Technologies-Relea
 | MAQ FTPServer | `ftpserver-vX.Y.Z` |
 | MAQ SIPhone | `siphone-vX.Y.Z` |
 
-- Sonunda tarih olan etiketler (ör. `ftpserver-v1.5.3-20261224`), aynı sürüm numarasıyla yeniden yapılmış yerel derlemelerdir.
-- GitHub'ın "Latest" işareti kullanılmaz: depo başına tektir, burada birden çok ürün var.
-
-**Durum (2026-12-25):** depo özel ve deneme amaçlı. Hangi sürümlerin kalacağı ve deponun herkese açılması henüz kararlaştırılmadı.
+- Buradaki kurulumlar MAQ TEKNOLOJİ ANONİM ŞİRKETİ adına imzalıdır. İmzayı görmek için dosyaya sağ tıklayın: Özellikler → Dijital İmzalar.
+- Sonunda tarih olan etiketler, aynı sürüm numarasıyla yeniden yapılmış derlemelerdir.
+- GitHub'ın "Latest" işareti dikkate alınmaz: depo başına tektir, burada birden çok ürün var. Her ürünün en yüksek sürüm numarası günceldir.

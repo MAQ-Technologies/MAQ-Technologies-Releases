@@ -10,9 +10,9 @@ MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri
 
 | Ürün | Açıklama | Sistem gereksinimi | İndirme |
 |---|---|---|---|
-| **MAQ Drive** | FTP, FTPS, SFTP ve WebDAV sunucularındaki klasörleri Windows Gezgini'nde sürücü harfi olarak gösterir. Fidye yazılımı koruması ve sürüm arşivi içerir. | Windows 10 (1809) ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=drive&expanded=true) |
-| **MAQ FTPServer** | Windows için FTP, FTPS ve SFTP dosya sunucusu. Antivirüs taraması, fidye kalkanı, şifreli yedekleme, Active Directory girişi ve denetim kaydı sunar. | Windows 10 (1607) / Windows Server 2016 ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=ftpserver&expanded=true) |
-| **MAQ SIPhone** | Standart SIP santralleriyle çalışan masaüstü telefon uygulaması. Sesli görüşme, konferans ve görüşme kaydı sunar. | Windows 10 ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=siphone&expanded=true) |
+| **MAQ.Drive** | FTP, FTPS, SFTP ve WebDAV sunucularındaki klasörleri Windows Gezgini'nde sürücü harfi olarak gösterir. Fidye yazılımı koruması ve sürüm arşivi içerir. | Windows 10 (1809) ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=drive&expanded=true) |
+| **MAQ.FTPServer** | Windows için FTP, FTPS ve SFTP dosya sunucusu. Antivirüs taraması, fidye kalkanı, şifreli yedekleme, Active Directory girişi ve denetim kaydı sunar. | Windows 10 (1607) / Windows Server 2016 ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=ftpserver&expanded=true) |
+| **MAQ.SIPhone** | Standart SIP santralleriyle çalışan masaüstü telefon uygulaması. Sesli görüşme, konferans ve görüşme kaydı sunar. | Windows 10 ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=siphone&expanded=true) |
 
 ## Kurulum
 
@@ -20,9 +20,9 @@ MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri
 2. Dosyanın [dijital imzasını doğrulayın](#dosya-doğrulama).
 3. Kurulumu çalıştırıp ekrandaki adımları izleyin.
 
-MAQ Drive ve MAQ FTPServer kurulumu bir **kurulum anahtarı** ister. Anahtar için [info@maq.net.tr](mailto:info@maq.net.tr) adresine yazabilirsiniz.
+MAQ.Drive ve MAQ.FTPServer kurulumu bir **kurulum anahtarı** ister. Anahtar için [info@maq.net.tr](mailto:info@maq.net.tr) adresine yazabilirsiniz.
 
-MAQ Drive 1.13.0, MAQ FTPServer 1.6.2 ve sonraki sürümler, yeni sürüm yayımlandığında programın içinden güncellenebilir.
+MAQ.Drive 1.13.0, MAQ.FTPServer 1.6.2 ve sonraki sürümler, yeni sürüm yayımlandığında programın içinden güncellenebilir.
 
 ## Dosya doğrulama
 
@@ -38,9 +38,9 @@ Get-AuthenticodeSignature .\MAQ-Drive-Setup-X.Y.Z.exe | Format-List Status, Sign
 
 | Ürün | Etiket biçimi |
 |---|---|
-| MAQ Drive | `drive-vX.Y.Z` |
-| MAQ FTPServer | `ftpserver-vX.Y.Z` |
-| MAQ SIPhone | `siphone-vX.Y.Z` |
+| MAQ.Drive | `drive-vX.Y.Z` |
+| MAQ.FTPServer | `ftpserver-vX.Y.Z` |
+| MAQ.SIPhone | `siphone-vX.Y.Z` |
 
 - Bir ürünün güncel sürümü, en yüksek sürüm numarasına sahip olandır. GitHub'ın "Latest" işareti depo genelinde tek olduğu için dikkate alınmamalıdır.
 - Sonunda tarih bulunan etiketler, aynı sürüm numarasıyla yeniden yapılmış derlemelerdir.

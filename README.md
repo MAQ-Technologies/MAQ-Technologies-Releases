@@ -41,7 +41,6 @@ Get-AuthenticodeSignature .\MAQ-Drive-Setup-X.Y.Z.exe | Format-List Status, Sign
 | MAQ.FTPServer | `ftpserver-vX.Y.Z` |
 
 - Bir ürünün güncel sürümü, en yüksek sürüm numarasına sahip olandır. GitHub'ın "Latest" işareti depo genelinde tek olduğu için dikkate alınmamalıdır.
-- Sonunda tarih bulunan etiketler, aynı sürüm numarasıyla yeniden yapılmış derlemelerdir.
 - `drive/latest.json` ve `ftpserver/latest.json`, uygulamaların okuduğu imzalı güncelleme bildirimleridir; elle değiştirilmemelidir.
 
 ## MAQ Teknoloji hakkında

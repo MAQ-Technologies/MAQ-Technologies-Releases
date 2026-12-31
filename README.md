@@ -4,7 +4,7 @@
 
 *Manage. All. Quickly.* · [www.maq.net.tr](https://www.maq.net.tr) · [info@maq.net.tr](mailto:info@maq.net.tr)
 
-MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri bu depoda yayımlanır. Kaynak kod bu depoda yer almaz.
+MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri bu depoda yayımlanır. Kaynak kod bu depoda yer almaz; sürüm sayfalarındaki "Source code" dosyaları yalnızca bu deponun kendi dosyalarını içerir.
 
 ## Ürünler
 

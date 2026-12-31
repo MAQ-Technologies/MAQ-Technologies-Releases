@@ -1,8 +1,8 @@
-# MAQ Technologies Releases
+# MAQ.Releases
 
 MAQ ürünlerinin kurulum dosyaları. Kaynak kod burada durmaz.
 
-Kurulumlar [Releases](https://github.com/MAQ-Technologies/MAQ-Technologies-Releases/releases) bölümündedir:
+Kurulumlar [Releases](https://github.com/MAQ-Technologies/MAQ.Releases/releases) bölümündedir:
 
 | Ürün | Etiket |
 |---|---|

@@ -4,7 +4,7 @@
 
 *Manage. All. Quickly.* · [www.maq.net.tr](https://www.maq.net.tr) · [info@maq.net.tr](mailto:info@maq.net.tr)
 
-MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri bu depoda yayımlanır. Kaynak kod bu depoda yer almaz; sürüm sayfalarındaki "Source code" dosyaları yalnızca bu deponun kendi dosyalarını içerir.
+MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri bu depoda yayımlanır. Kaynak kod bu depoda yer almaz.
 
 ## Ürünler
 
@@ -21,6 +21,8 @@ MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri
 3. Kurulumu çalıştırıp ekrandaki adımları izleyin.
 
 MAQ Drive ve MAQ FTPServer kurulumu bir **kurulum anahtarı** ister. Anahtar için [info@maq.net.tr](mailto:info@maq.net.tr) adresine yazabilirsiniz.
+
+MAQ Drive 1.13.0, MAQ FTPServer 1.6.2 ve sonraki sürümler, yeni sürüm yayımlandığında programın içinden güncellenebilir.
 
 ## Dosya doğrulama
 

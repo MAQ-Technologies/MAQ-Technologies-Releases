@@ -12,7 +12,6 @@ MAQ ürünlerinin dijital imzalı kurulum dosyaları ve güncelleme bildirimleri
 |---|---|---|---|
 | **MAQ.Drive** | FTP, FTPS, SFTP ve WebDAV sunucularındaki klasörleri Windows Gezgini'nde sürücü harfi olarak gösterir. Fidye yazılımı koruması ve sürüm arşivi içerir. | Windows 10 (1809) ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=drive&expanded=true) |
 | **MAQ.FTPServer** | Windows için FTP, FTPS ve SFTP dosya sunucusu. Antivirüs taraması, fidye kalkanı, şifreli yedekleme, Active Directory girişi ve denetim kaydı sunar. | Windows 10 (1607) / Windows Server 2016 ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=ftpserver&expanded=true) |
-| **MAQ.SIPhone** | Standart SIP santralleriyle çalışan masaüstü telefon uygulaması. Sesli görüşme, konferans ve görüşme kaydı sunar. | Windows 10 ve üzeri, 64 bit | [Sürümler](https://github.com/MAQ-Technologies/MAQ.Releases/releases?q=siphone&expanded=true) |
 
 ## Kurulum
 
@@ -40,7 +39,6 @@ Get-AuthenticodeSignature .\MAQ-Drive-Setup-X.Y.Z.exe | Format-List Status, Sign
 |---|---|
 | MAQ.Drive | `drive-vX.Y.Z` |
 | MAQ.FTPServer | `ftpserver-vX.Y.Z` |
-| MAQ.SIPhone | `siphone-vX.Y.Z` |
 
 - Bir ürünün güncel sürümü, en yüksek sürüm numarasına sahip olandır. GitHub'ın "Latest" işareti depo genelinde tek olduğu için dikkate alınmamalıdır.
 - Sonunda tarih bulunan etiketler, aynı sürüm numarasıyla yeniden yapılmış derlemelerdir.
